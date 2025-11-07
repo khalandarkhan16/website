@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>ShopEase — Home</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body> 
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="logo">ShopEase</div>
+      <div class="search">
+        <input id="searchInput" placeholder="Search for products, brands and more" />
+        <button id="searchBtn">Search</button>
+      </div>
+      <nav class="nav-actions">
+        <a href="cart.html" class="cart">
+          <svg class="cart-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <path d="M16 10a4 4 0 0 1-8 0"></path>
+          </svg>
+          Cart (<span id="cartCount">0</span>)
+        </a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="hero-inner">
+        <div class="hero-content">
+          <h1 class="hero-title">Great deals, everyday — discover something new</h1>
+          <p class="hero-subtitle">Hand-picked products. Simple checkout. Fast browsing.</p>
+          <div class="hero-actions">
+            <a href="#products" class="btn-hero btn-hero-primary">Shop Now</a>
+            <a href="#products" class="btn-hero btn-hero-secondary">Browse Products</a>
+          </div>
+        </div>
+        <div class="hero-features">
+          <div class="hero-feature">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M20 7h-4M4 7h4m12 0v10a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V7m12 0V5a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v2"></path>
+            </svg>
+            <span>Free Shipping</span>
+          </div>
+          <div class="hero-feature">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+            </svg>
+            <span>Secure Payment</span>
+          </div>
+          <div class="hero-feature">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+              <polyline points="22 4 12 14.01 9 11.01"></polyline>
+            </svg>
+            <span>Easy Returns</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="products-section" id="products">
+      <div class="container">
+        <div class="products-grid" id="productList"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-section">
+          <h3>Get to Know Us</h3>
+          <ul>
+            <li><a href="#">About ShopEase</a></li>
+            <li><a href="#">Careers</a></li>
+            <li><a href="#">Press Releases</a></li>
+            <li><a href="#">ShopEase Science</a></li>
+          </ul>
+        </div>
+        <div class="footer-section">
+          <h3>Connect with Us</h3>
+          <ul>
+            <li><a href="#">Facebook</a></li>
+            <li><a href="#">Twitter</a></li>
+            <li><a href="#">Instagram</a></li>
+            <li><a href="#">LinkedIn</a></li>
+          </ul>
+        </div>
+        <div class="footer-section">
+          <h3>Make Money with Us</h3>
+          <ul>
+            <li><a href="#">Sell on ShopEase</a></li>
+            <li><a href="#">Sell under ShopEase Accelerator</a></li>
+            <li><a href="#">Become an Affiliate</a></li>
+            <li><a href="#">Advertise Your Products</a></li>
+          </ul>
+        </div>
+        <div class="footer-section">
+          <h3>Let Us Help You</h3>
+          <ul>
+            <li><a href="#">Your Account</a></li>
+            <li><a href="#">Returns Centre</a></li>
+            <li><a href="#">100% Purchase Protection</a></li>
+            <li><a href="#">Help</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div class="footer-logo">
+          <span class="logo">ShopEase</span>
+        </div>
+        <div class="footer-links">
+          <a href="#">Conditions of Use</a>
+          <a href="#">Privacy Notice</a>
+          <a href="#">Interest-Based Ads</a>
+        </div>
+        <div class="footer-copyright">
+          <p>&copy; 2024 ShopEase. All rights reserved. Built with HTML, CSS & JavaScript.</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/products.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
